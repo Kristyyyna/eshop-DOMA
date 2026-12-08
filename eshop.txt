@@ -1,0 +1,4 @@
+//názov,suma,ocakavana_doprava
+//Malý nákup,20.00,4.90
+//Veľký nákup,70.00,0.00
+Malý nákup,10.00,4.90
